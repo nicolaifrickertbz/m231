@@ -4,13 +4,13 @@
 
 | | |
 |---|---|
-| **Termin** | Tag 5 (22.09.2025) |
+| **Termin** | Tag 5 |
 | **Dauer** | 45 Minuten |
 | **Format** | Computer, Safe Exam Browser (SEB) – Moodle |
 | **Erlaubte Hilfsmittel** | Keine |
 | **Stoff** | Tag 1–4 |
 
-> Die Vorbereitung erfolgt **im Selbststudium** anhand dieses Dokuments – in Tag 5 selbst ist keine Vorbereitungszeit mehr eingeplant, es findet direkt die Prüfung statt. Zur Übung steht ausserdem eine **Moodle-Probeprüfung** (9 Fragen, gleicher Stil) zur Verfügung.
+> Zur Vorbereitung arbeiten Sie an Tag 5 vor der Prüfung mit den beiden **Prüfungstrainern** (Copilot-Agents M231 T05a und T05b). Dieses Dokument dient zum Nachschlagen und für den Selbsttest.
 
 ---
 
@@ -67,7 +67,7 @@ Authentifizierung = Wer bist du? / Autorisierung = Was darfst du? · Faktoren: W
 Phishing, Spear Phishing, Vishing, Pretexting, Baiting · gutes Passwort: ≥12 Zeichen, einzigartig · Passphrasen: lang & merkbar
 
 #### Datenschutzrecht (Tag 2)
-revDSG (CH) seit 01.09.2023 · DSGVO (EU) gilt via Marktortprinzip auch für CH-Firmen · besonders schützenswerte Daten (Gesundheit, Religion, Biometrie, …) · Meldepflicht Datenpanne: 72h an EDÖB
+revDSG (CH) seit 01.09.2023 · DSGVO (EU) gilt via Marktortprinzip auch für CH-Firmen · besonders schützenswerte Daten (Gesundheit, Religion, Biometrie, …) · Meldepflicht Datenpanne mit voraussichtlich hohem Risiko: so rasch als möglich an den EDÖB (DSGVO: innert 72 Stunden an die Aufsichtsbehörde)
 
 #### CIA-Triade & Datenschutz vs. Datensicherheit (Tag 3)
 Confidentiality/Integrity/Availability · Datenschutz = rechtlich/ethisch (Gesetze) · Datensicherheit = technisch/organisatorisch (Massnahmen) · Datensicherheit ist Voraussetzung, aber kein Ersatz für Datenschutz
