@@ -118,7 +118,14 @@ Der Stoff dazu kam an Tag 1. An **Tag 7** besprechen Sie Ihren Entscheid mit der
 3. Begründen Sie Ihre **Entscheidung** für einen Passwortmanager in mindestens 5 Sätzen.
 4. Legen Sie Tabelle und Begründung als Markdown-Datei in Ihrem Repository ab.
 
-### Schritt 4 · Lernjournal und Vertiefung (Kriterium 7)
+### Schritt 4 · Passwortmanager installieren (Kriterium 3)
+
+1. Installieren Sie den Passwortmanager, für den Sie sich in Schritt 3 entschieden haben, auf Ihrem
+   Gerät.
+2. Machen Sie sich mit der grundlegenden Nutzung vertraut. An **Tag 7** zeigen Sie der Lehrperson die
+   Installation und die grundlegende Nutzung (Checkpoint).
+
+### Schritt 5 · Lernjournal und Vertiefung (Kriterium 7)
 
 1. Führen Sie Ihr Lernjournal nach, auch den Eintrag zu Tag 5.
 2. Schreiben Sie eine **inhaltliche Vertiefung**: eine kurze Zusammenfassung eines Themas aus Tag 1–4
