@@ -1,4 +1,4 @@
-# Tag 05 - LB1 Theorieprüfung
+# Tag 05 - LB1 Theorieprüfung & LB3-Arbeitszeit
 
 <details>
   <summary>
@@ -7,17 +7,19 @@
 
 ## LB1 – Theorieprüfung 1
 
-> 🤖 **Prüfungstrainer (Copilot-Agents):** [M231 T05a LB1 Identität/Recht](https://m365.cloud.microsoft/chat/?titleId=T_17ade75b-ca08-1b30-91e6-6097091f01e7&source=embedded-builder) (Stoff Tag 1–2) · [M231 T05b LB1 Schutz & Privacy](https://m365.cloud.microsoft/chat/?titleId=T_15d2d01e-d320-d887-4853-113be48d6475&source=embedded-builder) (Stoff Tag 3–4) — mit dem TBZ-Konto öffnen und **Start** tippen.
-
 | | |
 |---|---|
-| **Prüfungstermin** | Tag 5 (22.09.2025) |
+| **Prüfungstermin** | Tag 5, 08:15–09:00 |
 | **Dauer** | 45 Minuten |
 | **Format** | Computer, **Safe Exam Browser (SEB)** – Moodle |
 | **Erlaubte Hilfsmittel** | Keine |
 | **Stoff** | Tag 1–4 |
 
-> Es findet in Tag 5 **keine Vorbereitungszeit im Unterricht** mehr statt – die Prüfung beginnt direkt. Vorbereitung erfolgt im Selbststudium: **[Lernziele & Kurzrepetition LB1](lbs/lb1/lb1-lernziele.md)** sowie eine Moodle-Probeprüfung (9 Fragen, gleicher Stil).
+| Klasse | Mit Safe Exam Browser | Ohne Safe Exam Browser (nur nach Absprache) |
+|---|---|---|
+| AP 26b | [LB1 mit Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22945) | [LB1 ohne Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22946) |
+
+Den Test ohne Safe Exam Browser schreiben nur, wer das mit der Lehrperson abgesprochen hat.
 
 ---
 
@@ -26,9 +28,12 @@
 > Sozialform: Einzelarbeit, Stille
 > Dauer: 45min
 
-1. Lehrperson startet die Prüfung in Moodle, Klasse startet **Safe Exam Browser (SEB)** mit der Konfigurationsdatei/dem Link der Lehrperson.
-2. Keine Hilfsmittel: keine Zusammenfassung, keine weiteren Geräte, kein Internetzugriff ausserhalb von SEB.
-3. Nach Ablauf der 45 Minuten wird die Prüfung automatisch abgegeben (Moodle-Zeitlimit).
+1. Die Lehrperson gibt die Prüfung im [Moodle-Kurs](https://moodle.edu.zh.ch/course/view.php?id=866) frei.
+2. Öffnen Sie die LB1 mit Safe Exam Browser (Link oben) und starten Sie den Safe Exam Browser über den Knopf auf der Testseite – wie beim SEB-Test an Tag 1.
+3. Keine Hilfsmittel: keine Zusammenfassung, keine weiteren Geräte, kein Internetzugriff ausserhalb von SEB.
+4. Nach Ablauf der 45 Minuten wird die Prüfung automatisch abgegeben (Moodle-Zeitlimit).
+
+> Startet der Safe Exam Browser bei Ihnen nicht, melden Sie sich sofort bei der Lehrperson.
 
 ---
 
@@ -36,10 +41,65 @@
 
 > Lernziele im Detail: **[LBs/LB1/lb1-lernziele.md](lbs/lb1/lb1-lernziele.md)**. Symmetrische/asymmetrische Verschlüsselung, PKI und Häufigkeitsanalyse (Tag 6/7) sind **nicht** Teil von LB1 (→ LB2). Git/Markdown (Tag 2) ist ebenfalls **nicht** Teil von LB1 (→ LB3).
 
----
+</details>
 
-### Lernjournal-Eintrag Tag 5
 
-Halten Sie fest: Wie ist die LB1-Prüfung für Sie gelaufen? Was lief gut, was war schwierig? (hilft beim Lernen für LB2)
+<details>
+  <summary>
+	Block: LB3-Arbeitszeit (restliche Zeit, ~110')
+  </summary>
+
+## LB3 – Arbeitszeit am persönlichen Dossier
+
+Nach der Prüfung arbeiten Sie an Ihrem Dossier für LB3. Die vollständigen Anforderungen
+stehen im **[LB3-Auftrag](lbs/lb3/lb3-auftrag.md)** – lesen Sie dort das jeweilige Kriterium, bevor Sie
+beginnen.
+
+> Sozialform: Einzelarbeit
+> Abgabe: alles in Ihrem LB3-Repository; abgegeben wird das Dossier an Tag 9
+
+### Aufgabe 1 · Lizenz für Ihr Repository (Kriterium 9)
+
+Der Stoff dazu kam an Tag 4.
+
+1. Wählen Sie eine Lizenz, die zu den Inhalten Ihres Portfolios passt.
+2. Fügen Sie die Datei `LICENSE.md` in Ihr Repository ein.
+3. Begründen Sie Ihre Wahl in 2–3 Sätzen: Warum diese Lizenz und nicht eine andere?
+
+### Aufgabe 2 · Mehrfaktor-Authentifizierung (Kriterium 8)
+
+Der Stoff dazu kam an Tag 1.
+
+1. Aktivieren Sie MFA auf einem selbst gewählten Online-Konto. Ist dort bereits MFA aktiv, wählen Sie
+   ein anderes Konto.
+2. Dokumentieren Sie im Portfolio: welches Konto, welche MFA-Methode (App, SMS, Hardware-Token) und
+   **warum** Sie diese gewählt haben (mind. 3 Sätze).
+
+> **Wichtig:** Keine Screenshots von Codes, Backup-Keys oder Passwörtern – nur die Einstellungsseite
+> bzw. die Bestätigung, dass MFA aktiv ist.
+
+### Aufgabe 3 · Passwortmanager vergleichen (Kriterium 2)
+
+Der Stoff dazu kam an Tag 1. An **Tag 7** besprechen Sie Ihren Entscheid mit der Lehrperson
+(Checkpoint) – bis dann muss der Vergleich stehen.
+
+1. Recherchieren Sie **mindestens zwei Passwortmanager**.
+2. Vergleichen Sie sie anhand von selbst gewählten Kriterien in einer **Vergleichstabelle**.
+3. Begründen Sie Ihre **Entscheidung** für einen Passwortmanager in mindestens 5 Sätzen.
+4. Legen Sie Tabelle und Begründung als Markdown-Datei in Ihrem Repository ab.
+
+### Aufgabe 4 · Passwortmanager installieren (Kriterium 3)
+
+1. Installieren Sie den Passwortmanager, für den Sie sich in Aufgabe 3 entschieden haben, auf Ihrem
+   Gerät.
+2. Machen Sie sich mit der grundlegenden Nutzung vertraut. An **Tag 7** zeigen Sie der Lehrperson die
+   Installation und die grundlegende Nutzung (Checkpoint).
+
+### Aufgabe 5 · Lernjournal und Vertiefung (Kriterium 7)
+
+1. Führen Sie Ihr Lernjournal nach, auch den Eintrag zu Tag 5.
+2. Schreiben Sie eine **inhaltliche Vertiefung**: eine kurze Zusammenfassung eines Themas aus Tag 1–4
+   in eigenen Worten.
+3. Führen Sie das Inhaltsverzeichnis in Ihrem README nach.
 
 </details>
