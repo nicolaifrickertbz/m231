@@ -46,18 +46,12 @@
 
 ## LB3 – Arbeitszeit am persönlichen Dossier
 
-Nach der Prüfung arbeiten Sie an Ihrem Dossier für LB3. Heute sind die Kriterien dran, deren Stoff Sie
-schon kennen und für die es an keinem anderen Tag Arbeitszeit gibt. Die vollständigen Anforderungen
+Nach der Prüfung arbeiten Sie an Ihrem Dossier für LB3. Die vollständigen Anforderungen
 stehen im **[LB3-Auftrag](lbs/lb3/lb3-auftrag.md)** – lesen Sie dort das jeweilige Kriterium, bevor Sie
 beginnen.
 
 > Sozialform: Einzelarbeit
 > Abgabe: alles in Ihrem LB3-Repository; abgegeben wird das Dossier an Tag 9
-
-Von **09:00 bis 09:15** ist Lesezeit an der ganzen Schule. Wer die Prüfung früher abgibt, beginnt schon
-vorher mit Schritt 1.
-
-Arbeiten Sie die Schritte **der Reihe nach** ab.
 
 ### Schritt 1 · Lizenz für Ihr Repository (Kriterium 9)
 
