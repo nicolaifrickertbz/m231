@@ -98,8 +98,6 @@ Der Stoff dazu kam an Tag 1. An **Tag 7** besprechen Sie Ihren Entscheid mit der
 ### Aufgabe 5 · Lernjournal und Vertiefung (Kriterium 7)
 
 1. Führen Sie Ihr Lernjournal nach, auch den Eintrag zu Tag 5.
-2. Schreiben Sie eine **inhaltliche Vertiefung**: eine kurze Zusammenfassung eines Themas aus Tag 1–4
-   in eigenen Worten.
-3. Führen Sie das Inhaltsverzeichnis in Ihrem README nach.
+2. Führen Sie das Inhaltsverzeichnis in Ihrem README nach.
 
 </details>
