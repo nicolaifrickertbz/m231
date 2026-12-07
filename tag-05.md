@@ -55,7 +55,7 @@ beginnen.
 > Sozialform: Einzelarbeit
 > Abgabe: alles in Ihrem LB3-Repository; abgegeben wird das Dossier an Tag 9
 
-### Schritt 1 · Lizenz für Ihr Repository (Kriterium 9)
+### Aufgabe 1 · Lizenz für Ihr Repository (Kriterium 9)
 
 Der Stoff dazu kam an Tag 4.
 
@@ -63,7 +63,7 @@ Der Stoff dazu kam an Tag 4.
 2. Fügen Sie die Datei `LICENSE.md` in Ihr Repository ein.
 3. Begründen Sie Ihre Wahl in 2–3 Sätzen: Warum diese Lizenz und nicht eine andere?
 
-### Schritt 2 · Mehrfaktor-Authentifizierung (Kriterium 8)
+### Aufgabe 2 · Mehrfaktor-Authentifizierung (Kriterium 8)
 
 Der Stoff dazu kam an Tag 1.
 
@@ -75,7 +75,7 @@ Der Stoff dazu kam an Tag 1.
 > **Wichtig:** Keine Screenshots von Codes, Backup-Keys oder Passwörtern – nur die Einstellungsseite
 > bzw. die Bestätigung, dass MFA aktiv ist.
 
-### Schritt 3 · Passwortmanager vergleichen (Kriterium 2)
+### Aufgabe 3 · Passwortmanager vergleichen (Kriterium 2)
 
 Der Stoff dazu kam an Tag 1. An **Tag 7** besprechen Sie Ihren Entscheid mit der Lehrperson
 (Checkpoint) – bis dann muss der Vergleich stehen.
@@ -85,14 +85,14 @@ Der Stoff dazu kam an Tag 1. An **Tag 7** besprechen Sie Ihren Entscheid mit der
 3. Begründen Sie Ihre **Entscheidung** für einen Passwortmanager in mindestens 5 Sätzen.
 4. Legen Sie Tabelle und Begründung als Markdown-Datei in Ihrem Repository ab.
 
-### Schritt 4 · Passwortmanager installieren (Kriterium 3)
+### Aufgabe 4 · Passwortmanager installieren (Kriterium 3)
 
-1. Installieren Sie den Passwortmanager, für den Sie sich in Schritt 3 entschieden haben, auf Ihrem
+1. Installieren Sie den Passwortmanager, für den Sie sich in Aufgabe 3 entschieden haben, auf Ihrem
    Gerät.
 2. Machen Sie sich mit der grundlegenden Nutzung vertraut. An **Tag 7** zeigen Sie der Lehrperson die
    Installation und die grundlegende Nutzung (Checkpoint).
 
-### Schritt 5 · Lernjournal und Vertiefung (Kriterium 7)
+### Aufgabe 5 · Lernjournal und Vertiefung (Kriterium 7)
 
 1. Führen Sie Ihr Lernjournal nach, auch den Eintrag zu Tag 5.
 2. Schreiben Sie eine **inhaltliche Vertiefung**: eine kurze Zusammenfassung eines Themas aus Tag 1–4
