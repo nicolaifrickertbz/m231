@@ -2,38 +2,6 @@
 
 <details>
   <summary>
-	Block: Safe Exam Browser einrichten (~15')
-  </summary>
-
-> Sozialform: Einzelarbeit
-> Dauer: 15min
-> Abgabe: Test «SEB-Test» in Moodle
-
-Die LB1 schreiben Sie gleich anschliessend in Moodle mit dem **Safe Exam Browser**. Er sperrt während
-der Prüfung alle anderen Programme. Auch wer ihn an Tag 1 eingerichtet hat, prüft jetzt mit dem
-SEB-Test, ob er noch startet.
-
-1. Ist der Safe Exam Browser noch nicht installiert, laden Sie ihn für Ihr System herunter und
-   installieren Sie ihn:
-   [safeexambrowser.org/download_en.html](https://safeexambrowser.org/download_en.html)
-   (Windows: Installer ausführen · macOS: App in den Ordner «Programme» ziehen · iPad: App Store)
-2. Speichern Sie offene Arbeit. Der Safe Exam Browser kann beim Start andere Programme schliessen.
-3. Öffnen Sie in Ihrem normalen Browser den Moodle-Test
-   [SEB-Test – Safe Exam Browser prüfen](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22406).
-4. Starten Sie dort den Safe Exam Browser über den Knopf auf der Testseite. Klappt das nicht, laden Sie
-   mit «Konfiguration herunterladen» die Datei herunter und öffnen Sie sie.
-5. Melden Sie sich im Safe Exam Browser bei Moodle an, beantworten Sie die eine Frage und geben Sie den
-   Test ab.
-6. Beenden Sie den Safe Exam Browser über den Knopf zum Beenden unten rechts.
-
-> Sie arbeiten mit **Linux**, haben **keine Adminrechte** oder der Safe Exam Browser startet nicht?
-> Melden Sie sich **sofort** bei der Lehrperson, nicht erst beim Prüfungsstart.
-
-</details>
-
-
-<details>
-  <summary>
 	Block: LB1 Theorieprüfung (~45')
   </summary>
 
@@ -41,7 +9,7 @@ SEB-Test, ob er noch startet.
 
 | | |
 |---|---|
-| **Prüfungstermin** | Tag 5, direkt nach dem Einrichten des Safe Exam Browsers |
+| **Prüfungstermin** | Tag 5, 08:15–09:00 |
 | **Dauer** | 45 Minuten |
 | **Format** | Computer, **Safe Exam Browser (SEB)** – Moodle |
 | **Erlaubte Hilfsmittel** | Keine |
@@ -55,7 +23,7 @@ SEB-Test, ob er noch startet.
 > Dauer: 45min
 
 1. Die Lehrperson gibt die Prüfung im [Moodle-Kurs](https://moodle.edu.zh.ch/course/view.php?id=866) frei.
-2. Öffnen Sie die LB1 und starten Sie den Safe Exam Browser über den Knopf auf der Testseite – wie beim SEB-Test.
+2. Öffnen Sie die LB1 und starten Sie den Safe Exam Browser über den Knopf auf der Testseite – wie beim SEB-Test an Tag 1.
 3. Keine Hilfsmittel: keine Zusammenfassung, keine weiteren Geräte, kein Internetzugriff ausserhalb von SEB.
 4. Nach Ablauf der 45 Minuten wird die Prüfung automatisch abgegeben (Moodle-Zeitlimit).
 
@@ -85,6 +53,9 @@ beginnen.
 
 > Sozialform: Einzelarbeit
 > Abgabe: alles in Ihrem LB3-Repository; abgegeben wird das Dossier an Tag 9
+
+Von **09:00 bis 09:15** ist Lesezeit an der ganzen Schule. Wer die Prüfung früher abgibt, beginnt schon
+vorher mit Schritt 1.
 
 Arbeiten Sie die Schritte **der Reihe nach** ab.
 
