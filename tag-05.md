@@ -14,6 +14,7 @@
 | **Format** | Computer, **Safe Exam Browser (SEB)** – Moodle |
 | **Erlaubte Hilfsmittel** | Keine |
 | **Stoff** | Tag 1–4 |
+| **Moodle** | [LB1 – mit Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22945) · [LB1 – ohne Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22946) (nur nach Absprache) |
 
 ---
 
@@ -23,12 +24,13 @@
 > Dauer: 45min
 
 1. Die Lehrperson gibt die Prüfung im [Moodle-Kurs](https://moodle.edu.zh.ch/course/view.php?id=866) frei.
-2. Öffnen Sie die LB1 und starten Sie den Safe Exam Browser über den Knopf auf der Testseite – wie beim SEB-Test an Tag 1.
+2. Öffnen Sie die [LB1 – mit Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22945) und starten Sie den Safe Exam Browser über den Knopf auf der Testseite – wie beim SEB-Test an Tag 1.
 3. Keine Hilfsmittel: keine Zusammenfassung, keine weiteren Geräte, kein Internetzugriff ausserhalb von SEB.
 4. Nach Ablauf der 45 Minuten wird die Prüfung automatisch abgegeben (Moodle-Zeitlimit).
 
 > Startet der Safe Exam Browser bei Ihnen nicht, schreiben Sie die Prüfung nach Absprache mit der
-> Lehrperson im normalen Browser.
+> Lehrperson im normalen Browser:
+> [LB1 – ohne Safe Exam Browser](https://moodle.edu.zh.ch/mod/quiz/view.php?id=22946).
 
 ---
 
