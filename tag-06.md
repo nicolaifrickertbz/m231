@@ -307,6 +307,25 @@ Der **Kasiski-Test** (1863) ermöglicht es, die Schlüssellänge eines Vigenère
 - **Padding:** Zufällige Zeichen werden hinzugefügt
 - **Moderne Verfahren** wie AES sind vollständig resistent gegen Häufigkeitsanalyse
 
+---
+
+### Transferaufgabe: Caesar von Hand knacken
+
+> Sozialform: Einzelarbeit → Plenum
+> Dauer: 10min
+> Abgabe: Plenum
+
+Der folgende Geheimtext wurde mit einer Caesar-Chiffre verschlüsselt. Der Schlüssel ist unbekannt.
+
+```
+GOB NOX CMRVEOCCOV UOXXD VSOCD TONO QOROSWO XKMRBSMRD
+```
+
+1. Zählen Sie die Buchstaben und bestimmen Sie den häufigsten.
+2. Berechnen Sie die vermutete Verschiebung (A = 0 … Z = 25).
+3. Entschlüsseln Sie den Text **von Hand**, ohne Tool und ohne KI. Ergibt er keinen Sinn, probieren Sie den nächsthäufigen Buchstaben.
+4. Notieren Sie: häufigster Buchstabe, Verschiebung, Klartext.
+
 </details>
 
 
