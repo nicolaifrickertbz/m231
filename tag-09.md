@@ -7,7 +7,7 @@
 
 ## Git im Team
 
-> 🤖 **Copilot-Agent:** [M231 T09a Git im Team](https://m365.cloud.microsoft/chat/?titleId=T_5cae40bd-d7dd-1951-0c53-e7fd3f8aba6f&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T09a Git im Team](https://copilot.cloud.microsoft/chat/?titleId=T_5cae40bd-d7dd-1951-0c53-e7fd3f8aba6f&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Grundlegende Git-Befehle (Repetition)
 
@@ -167,7 +167,7 @@ Dies ist die Änderung von Kollegin
 
 ## Ransomware
 
-> 🤖 **Copilot-Agent:** [M231 T09b Ransomware](https://m365.cloud.microsoft/chat/?titleId=T_408c81ce-a3b1-e630-820a-474d90ebe9a7&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T09b Ransomware](https://copilot.cloud.microsoft/chat/?titleId=T_408c81ce-a3b1-e630-820a-474d90ebe9a7&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 **Ransomware** ist Schadsoftware, die Dateien verschlüsselt und **Lösegeld** (engl. ransom) für den Entschlüsselungsschlüssel fordert.
 
@@ -275,7 +275,7 @@ flowchart TD
 
 ## Backup-Konzepte
 
-> 🤖 **Copilot-Agent:** [M231 T09c Backup & RAID](https://m365.cloud.microsoft/chat/?titleId=T_7d3bb284-7a17-72c5-f19c-46dad599f31e&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T09c Backup & RAID](https://copilot.cloud.microsoft/chat/?titleId=T_7d3bb284-7a17-72c5-f19c-46dad599f31e&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Warum Backup?
 

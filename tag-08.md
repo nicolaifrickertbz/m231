@@ -7,7 +7,7 @@
 
 ## Das CIA-Prinzip (Schutzziele der Informationssicherheit)
 
-> 🤖 **Copilot-Agent:** [M231 T08a CIA-Prinzip](https://m365.cloud.microsoft/chat/?titleId=T_3abe5f98-7654-e12b-0e74-ba727277abfa&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T08a CIA-Prinzip](https://copilot.cloud.microsoft/chat/?titleId=T_3abe5f98-7654-e12b-0e74-ba727277abfa&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 > Repetition aus [Tag 3](tag-03.md): Heute vertiefen wir mit Bedrohung → Massnahme → Kontrolle und Fallstudien. Aufgaben: **Arbeitsblatt Tag 8, Teil A**.
 
@@ -174,7 +174,7 @@ Analysieren Sie in Zweiergruppen je eine Fallstudie: Welches CIA-Ziel ist primä
 
 ## Risikomanagement
 
-> 🤖 **Copilot-Agent:** [M231 T08b Risikomanagement](https://m365.cloud.microsoft/chat/?titleId=T_d44cbb02-b828-3217-987c-44ffb650a0cf&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T08b Risikomanagement](https://copilot.cloud.microsoft/chat/?titleId=T_d44cbb02-b828-3217-987c-44ffb650a0cf&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Grundformel
 
@@ -282,7 +282,7 @@ quadrantChart
 
 ## PGP – Pretty Good Privacy
 
-> 🤖 **Copilot-Agent:** [M231 T08c PGP](https://m365.cloud.microsoft/chat/?titleId=T_7bc6a6a5-fa1c-9ec8-ba68-4d810935ad5a&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T08c PGP](https://copilot.cloud.microsoft/chat/?titleId=T_7bc6a6a5-fa1c-9ec8-ba68-4d810935ad5a&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 **PGP** ist ein Verschlüsselungsprogramm für E-Mails und Dateien. Es basiert auf asymmetrischer Verschlüsselung und verwendet das **Web of Trust** als Alternative zur PKI (Public Key Infrastructure).
 

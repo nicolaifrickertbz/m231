@@ -7,7 +7,7 @@
 
 ## Die CIA-Triade
 
-> 🤖 **Copilot-Agent:** [M231 T03a CIA-Triade](https://m365.cloud.microsoft/chat/?titleId=T_ee6f652f-82e3-c68f-3ea1-d51c6decaac9&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T03a CIA-Triade](https://copilot.cloud.microsoft/chat/?titleId=T_ee6f652f-82e3-c68f-3ea1-d51c6decaac9&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Bevor wir Datenschutz und Datensicherheit einander gegenüberstellen, brauchen wir eine gemeinsame Basis: die drei klassischen Schutzziele der Informationssicherheit.
 
@@ -68,7 +68,7 @@ Bearbeiten Sie beide Teile allein. Im Plenum werden die Zuordnungen besprochen.
 
 ## Datenschutz und Datensicherheit – wo ist der Unterschied?
 
-> 🤖 **Copilot-Agent:** [M231 T03b Schutz/Sicherheit](https://m365.cloud.microsoft/chat/?titleId=T_1dc16d89-9697-33b8-aac7-7fc4dacd3cb4&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T03b Schutz/Sicherheit](https://copilot.cloud.microsoft/chat/?titleId=T_1dc16d89-9697-33b8-aac7-7fc4dacd3cb4&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ```mermaid
 flowchart LR
@@ -218,7 +218,7 @@ Halten Sie das Ergebnis danach im Lernjournal fest.
 
 ## Online-Anonymität
 
-> 🤖 **Copilot-Agent:** [M231 T03c Online-Anonymität](https://m365.cloud.microsoft/chat/?titleId=T_e48bfecd-0a79-b9bf-94ba-807e9b392571&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T03c Online-Anonymität](https://copilot.cloud.microsoft/chat/?titleId=T_e48bfecd-0a79-b9bf-94ba-807e9b392571&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Warum Anonymität?
 - Schutz der Privatsphäre

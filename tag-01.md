@@ -142,7 +142,7 @@ Tauschen Sie sich zu Teil 2 mit dem Pultnachbar aus.
 
 ## Authentifizierung vs. Autorisierung
 
-> 🤖 **Copilot-Agent:** [M231 T01a Authentifizierung](https://m365.cloud.microsoft/chat/?titleId=T_dd22b379-ff54-cde3-f403-a1d79966cbf4&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T01a Authentifizierung](https://copilot.cloud.microsoft/chat/?titleId=T_dd22b379-ff54-cde3-f403-a1d79966cbf4&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Begriffe
 
@@ -252,7 +252,7 @@ Sie verwalten die IT-Infrastruktur einer kleinen Firma (20 Mitarbeitende, 3 Abte
 
 ## Social Engineering
 
-> 🤖 **Copilot-Agent:** [M231 T01b Social Engineering](https://m365.cloud.microsoft/chat/?titleId=T_bf5f2628-c443-a8c2-e0e8-070510f3090c&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T01b Social Engineering](https://copilot.cloud.microsoft/chat/?titleId=T_bf5f2628-c443-a8c2-e0e8-070510f3090c&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Social Engineering bezeichnet das **gezielte Manipulieren von Menschen**, um vertrauliche Informationen zu erhalten oder Handlungen auszulösen – ohne technische Angriffe.
 
