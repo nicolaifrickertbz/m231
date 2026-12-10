@@ -90,7 +90,7 @@ Die folgende Tabelle zeigt, wie eine korrekt dokumentierte Checkliste aussieht. 
 
 ## Symmetrische Verschlüsselung
 
-> 🤖 **Copilot-Agent:** [M231 T06a Symmetrisch](https://m365.cloud.microsoft/chat/?titleId=T_f040e8c0-daf2-1f1e-93c9-5db1fc779b13&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T06a Symmetrisch](https://copilot.cloud.microsoft/chat/?titleId=T_f040e8c0-daf2-1f1e-93c9-5db1fc779b13&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Bei der **symmetrischen Verschlüsselung** wird **derselbe Schlüssel** zum Ver- und Entschlüsseln verwendet.
 
@@ -218,7 +218,7 @@ FPUBXBYNQR VFG FPUJRVMREVFPU
 
 ## Häufigkeitsanalyse
 
-> 🤖 **Copilot-Agent:** [M231 T06b Häufigkeitsanalyse](https://m365.cloud.microsoft/chat/?titleId=T_4a3db9dd-2ca9-39c9-4dac-88d26f629d5b&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T06b Häufigkeitsanalyse](https://copilot.cloud.microsoft/chat/?titleId=T_4a3db9dd-2ca9-39c9-4dac-88d26f629d5b&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Die **Häufigkeitsanalyse** nutzt die statistische Verteilung von Buchstaben in einer Sprache, um verschlüsselte Texte zu knacken. Sie ist eines der ältesten kryptoanalytischen Werkzeuge und wurde bereits im 9. Jahrhundert vom arabischen Gelehrten Al-Kindi beschrieben.
 
