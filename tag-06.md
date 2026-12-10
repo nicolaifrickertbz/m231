@@ -2,7 +2,7 @@
 
 <details>
   <summary>
-	Block: Checklisten Datenschutzbeauftragter (LB3-Auftrag) (~45')
+	Block: Checklisten Datenschutzbeauftragter (LB3-Auftrag) (~40')
   </summary>
 
 ## Checklisten des Datenschutzbeauftragten
@@ -65,7 +65,7 @@ Die folgende Tabelle zeigt, wie eine korrekt dokumentierte Checkliste aussieht. 
 ### Auftrag (LB3-Kriterium Nr. 4)
 
 > Sozialform: Einzelarbeit
-> Dauer: 20min (Rest als Hausaufgabe/LB3)
+> Dauer: 40min (Rest als Hausaufgabe)
 > Abgabe: Git-Repository (Markdown-Datei)
 
 **Auftrag:**
@@ -85,12 +85,12 @@ Die folgende Tabelle zeigt, wie eine korrekt dokumentierte Checkliste aussieht. 
 
 <details>
   <summary>
-	Block: Symmetrische Verschlüsselung (~50')
+	Block: Symmetrische Verschlüsselung (~60')
   </summary>
 
 ## Symmetrische Verschlüsselung
 
-> 🤖 **Copilot-Agent:** [M231 T06a Symmetrisch](https://m365.cloud.microsoft/chat/?titleId=T_f040e8c0-daf2-1f1e-93c9-5db1fc779b13&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T06a Symmetrisch](https://copilot.cloud.microsoft/chat/?titleId=T_f040e8c0-daf2-1f1e-93c9-5db1fc779b13&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Bei der **symmetrischen Verschlüsselung** wird **derselbe Schlüssel** zum Ver- und Entschlüsseln verwendet.
 
@@ -165,7 +165,7 @@ flowchart LR
 | Algorithmus | Schlüssellänge | Status |
 |---|---|---|
 | **DES** | 56 Bit | Unsicher (seit 1999 gebrochen) |
-| **3DES** | 112/168 Bit | Veraltet, bald abgekündigt |
+| **3DES** | 112/168 Bit | Veraltet – das NIST lässt 3DES zum Verschlüsseln seit 2024 nicht mehr zu |
 | **AES-128** | 128 Bit | Sicher |
 | **AES-256** | 256 Bit | Sehr sicher, Standard |
 
@@ -189,24 +189,36 @@ flowchart LR
 
 Entschlüsseln Sie folgende Nachricht (Schlüssel = 13, sog. ROT13):
 ```
-ZBURG VFG FPUJRVMREVFPU
+FPUBXBYNQR VFG FPUJRVMREVFPU
 ```
 
 *Tipp: ROT13 ist selbst-invers – Sie können die gleiche Operation zum Ver- und Entschlüsseln nutzen.*
 
 **Bonusaufgabe:** Verschlüsseln Sie Ihren Vornamen mit dem Vigenère-Schlüsselwort `MODUL`. Tauschen Sie den Geheimtext mit der Nachbarperson aus und versuchen Sie, ihn zu entschlüsseln.
 
+---
+
+### Auftrag: Eigene Datei verschlüsseln (LB3-Kriterium Nr. 10)
+
+> Sozialform: Einzelarbeit
+> Dauer: 15min
+> Abgabe: Git-Repository (Markdown-Datei)
+
+1. Verschlüsseln Sie eine eigene Datei oder einen Ordner mit einem symmetrischen Verschlüsselungswerkzeug (z. B. 7-Zip mit AES-256, VeraCrypt).
+2. Prüfen Sie, dass sich die Datei nur mit dem Passwort wieder öffnen lässt.
+3. Dokumentieren Sie im Repository: verwendetes Tool, Vorgehen (kurz beschrieben, **ohne** Passwort) und eine Reflexion (mind. 2 Sätze): Wo würden Sie das im Alltag oder im Beruf einsetzen?
+
 </details>
 
 
 <details>
   <summary>
-	Block: Häufigkeitsanalyse & Kryptoanalyse (~35')
+	Block: Häufigkeitsanalyse & Kryptoanalyse (~30')
   </summary>
 
 ## Häufigkeitsanalyse
 
-> 🤖 **Copilot-Agent:** [M231 T06b Häufigkeitsanalyse](https://m365.cloud.microsoft/chat/?titleId=T_4a3db9dd-2ca9-39c9-4dac-88d26f629d5b&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T06b Häufigkeitsanalyse](https://copilot.cloud.microsoft/chat/?titleId=T_4a3db9dd-2ca9-39c9-4dac-88d26f629d5b&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Die **Häufigkeitsanalyse** nutzt die statistische Verteilung von Buchstaben in einer Sprache, um verschlüsselte Texte zu knacken. Sie ist eines der ältesten kryptoanalytischen Werkzeuge und wurde bereits im 9. Jahrhundert vom arabischen Gelehrten Al-Kindi beschrieben.
 
@@ -242,32 +254,33 @@ GHU VFKOXVVHO LVW GUHL
 
 | Buchstabe | Anzahl |
 |-----------|--------|
+| V | 4 |
 | H | 3 |
-| V | 3 |
-| U | 2 |
 | G | 2 |
+| U | 2 |
+| O | 2 |
 | L | 2 |
-| W | 1 |
 | F | 1 |
 | K | 1 |
-| O | 1 |
 | X | 1 |
-| I | 1 |
+| W | 1 |
 
 **Schritt 2: Häufigsten Buchstaben identifizieren**
 
-`H` und `V` kommen je 3-mal vor. Im Deutschen ist `E` mit ~17.5 % am häufigsten.
+`V` kommt 4-mal vor, `H` 3-mal. Im Deutschen ist `E` mit ~17.5 % am häufigsten.
+
+Erster Versuch: `V` (Position 21) entspricht `E` (Position 4), Verschiebung 21 − 4 = 17. Das ergibt `PQD EOTXGEEQX UEF PDQU` – kein Sinn. Bei kurzen Texten ist die Statistik unsicher: Probieren Sie die 2–3 häufigsten Buchstaben durch.
 
 **Schritt 3: Verschiebung berechnen**
 
-Annahme: `H` (Position 7) entspricht `E` (Position 4)
+Zweiter Versuch: `H` (Position 7) entspricht `E` (Position 4)
 Verschiebung: 7 − 4 = **3**
 
-Probe: `V` (Position 21) − 3 = 18 = `S` → Das ist der zweithäufigste Buchstabe im Deutschen.
+Probe: `V` (Position 21) − 3 = 18 = `S` → Das ist ein häufiger Buchstabe im Deutschen (Rang 4).
 
 **Schritt 4: Gesamten Text entschlüsseln**
 
-Schlüssel = 3: `GHU VFKOXVVHO LVW GUHL` → `DER SCHLUESSEL IST DREI`
+Schlüssel = 3: `GHU VFKOXVVHO LVW GUHL` → `DER SCHLUSSEL IST DREI`
 
 ---
 
@@ -294,31 +307,35 @@ Der **Kasiski-Test** (1863) ermöglicht es, die Schlüssellänge eines Vigenère
 - **Padding:** Zufällige Zeichen werden hinzugefügt
 - **Moderne Verfahren** wie AES sind vollständig resistent gegen Häufigkeitsanalyse
 
+---
+
+### Transferaufgabe: Caesar von Hand knacken
+
+> Sozialform: Einzelarbeit → Plenum
+> Dauer: 10min
+> Abgabe: Plenum
+
+Der folgende Geheimtext wurde mit einer Caesar-Chiffre verschlüsselt. Der Schlüssel ist unbekannt.
+
+```
+GOB NOX CMRVEOCCOV UOXXD VSOCD TONO QOROSWO XKMRBSMRD
+```
+
+1. Zählen Sie die Buchstaben und bestimmen Sie den häufigsten.
+2. Berechnen Sie die vermutete Verschiebung (A = 0 … Z = 25).
+3. Entschlüsseln Sie den Text **von Hand**, ohne Tool und ohne KI. Ergibt er keinen Sinn, probieren Sie den nächsthäufigen Buchstaben.
+4. Notieren Sie: häufigster Buchstabe, Verschiebung, Klartext.
+
 </details>
 
 
 <details>
   <summary>
-	Block: KI-Werkstatt 4 – KI generiert ein Chiffrat, Sie knacken es (~15')
+	Block: Lernjournal (~5')
   </summary>
 
-## Eigenleistung geschützt: KI als Aufgabengeneratorin
+### Lernjournal-Eintrag Tag 6
 
-Hier hat KI eine bewusst begrenzte Rolle: Sie darf Ihnen eine **Übungsaufgabe erzeugen** – das eigentliche Knacken bleibt Ihre Eigenleistung ohne KI-Hilfe.
-
----
-
-### Übungsaufgabe
-
-> Sozialform: Partnerarbeit
-> Dauer: 15min
-> Abgabe: Plenum
-
-1. Bitten Sie eine KI, Ihnen einen **kurzen deutschen Satz (5–8 Wörter) mit einer Caesar-Chiffre** (beliebiger, Ihnen unbekannter Schlüssel zwischen 1 und 25) zu verschlüsseln. Lassen Sie sich nur den Geheimtext ausgeben, **nicht** den Schlüssel oder Klartext.
-2. Knacken Sie das Chiffrat **von Hand** mittels Häufigkeitsanalyse (wie im vorherigen Block gezeigt) – ohne die KI weiter zu befragen.
-3. Prüfen Sie Ihre Lösung: Bitten Sie die KI erst danach, den ursprünglichen Klartext und Schlüssel offenzulegen, und vergleichen Sie.
-4. Diskutieren Sie mit Ihrer Partnerin/Ihrem Partner: Wo half die Häufigkeitsanalyse sofort, wo mussten Sie durch Ausprobieren nachhelfen (z. B. bei kurzen Texten mit wenig Statistik)?
-
-> **Warum diese Übung so aufgebaut ist:** Die KI liefert nur das Ausgangsmaterial – die kryptoanalytische Eigenleistung (das eigentliche Lernziel dieses Blocks) bleibt bei Ihnen.
+Führen Sie Ihr Lernjournal zu Tag 6 nach.
 
 </details>
