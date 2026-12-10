@@ -7,7 +7,7 @@
 
 ## Urheberrecht
 
-> 🤖 **Copilot-Agent:** [M231 T04a Lizenzmodelle](https://m365.cloud.microsoft/chat/?titleId=T_05420929-01a5-7ecc-eb94-135a74874470&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T04a Lizenzmodelle](https://copilot.cloud.microsoft/chat/?titleId=T_05420929-01a5-7ecc-eb94-135a74874470&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Das **Urheberrecht** schützt geistige Schöpfungen (Texte, Bilder, Code, Musik usw.) automatisch ab dem Moment der Erstellung – ohne Registrierung.
 
@@ -145,7 +145,7 @@ Bearbeiten Sie beide Teile zu zweit. Im Plenum werden die Lösungen besprochen.
 
 ## Privacy-Threats
 
-> 🤖 **Copilot-Agent:** [M231 T04b Privacy-Threats](https://m365.cloud.microsoft/chat/?titleId=T_f2f173db-90aa-0770-c970-22d68e2c9183&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T04b Privacy-Threats](https://copilot.cloud.microsoft/chat/?titleId=T_f2f173db-90aa-0770-c970-22d68e2c9183&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 ### Cookies
 
@@ -266,7 +266,7 @@ sequenceDiagram
 
 ## Dark Patterns
 
-> 🤖 **Copilot-Agent:** [M231 T04c Dark Patterns](https://m365.cloud.microsoft/chat/?titleId=T_79e000ce-d723-b4c8-8ebe-165ba792c0cc&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T04c Dark Patterns](https://copilot.cloud.microsoft/chat/?titleId=T_79e000ce-d723-b4c8-8ebe-165ba792c0cc&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Dark Patterns sind **Gestaltungstricks in Benutzeroberflächen**, die Nutzer zu einer Handlung verleiten, die sie nicht wollten oder beabsichtigt hätten.
 

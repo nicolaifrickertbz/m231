@@ -7,7 +7,7 @@
 
 ## Asymmetrische Verschlüsselung
 
-> 🤖 **Copilot-Agent:** [M231 T07a Asymmetrisch & PKI](https://m365.cloud.microsoft/chat/?titleId=T_d9850eec-8ebc-3bfe-f61e-9ab8ecccaaee&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T07a Asymmetrisch & PKI](https://copilot.cloud.microsoft/chat/?titleId=T_d9850eec-8ebc-3bfe-f61e-9ab8ecccaaee&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Bei der **asymmetrischen Verschlüsselung** gibt es **zwei mathematisch verbundene Schlüssel**:
 - **Public Key (öffentlicher Schlüssel):** Kann frei verteilt werden. Wird zum Verschlüsseln verwendet.
@@ -122,7 +122,7 @@ sequenceDiagram
 
 ## Hybridverschlüsselung – das Beste aus beiden Welten
 
-> 🤖 **Copilot-Agent:** [M231 T07b Hybrid](https://m365.cloud.microsoft/chat/?titleId=T_5db67ea1-0f89-9b86-1420-c5b75fc51976&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T07b Hybrid](https://copilot.cloud.microsoft/chat/?titleId=T_5db67ea1-0f89-9b86-1420-c5b75fc51976&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 In der Praxis verwendet man **nie** nur symmetrische oder nur asymmetrische Verschlüsselung. Stattdessen kombiniert man beide Verfahren: das nennt man **Hybridverschlüsselung**.
 
@@ -181,7 +181,7 @@ Bei **End-to-End-Verschlüsselung** (wie bei Signal oder WhatsApp) wird die Nach
 
 ## Dateiablagesysteme
 
-> 🤖 **Copilot-Agent:** [M231 T07c Dateiablage](https://m365.cloud.microsoft/chat/?titleId=T_8369103e-d000-63d4-8c35-78b41f01c9b8&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
+> 🤖 **Copilot-Agent:** [M231 T07c Dateiablage](https://copilot.cloud.microsoft/chat/?titleId=T_8369103e-d000-63d4-8c35-78b41f01c9b8&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
 Ein gutes Ablagesystem hilft, Daten **schnell zu finden**, **sicher aufzubewahren** und **Verluste zu vermeiden**.
 
