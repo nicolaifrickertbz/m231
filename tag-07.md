@@ -2,7 +2,7 @@
 
 <details>
   <summary>
-	Block: Asymmetrische Verschlüsselung & PKI (~55')
+	Block: Asymmetrische Verschlüsselung & PKI (~45')
   </summary>
 
 ## Asymmetrische Verschlüsselung
@@ -20,7 +20,7 @@ flowchart LR
   N -- "Geheimtext" --> E["Entschlüsselung\nmit Bobs\nPrivate Key"] -- "Klartext" --> B
 ```
 
-> **Merkregel:** Was mit dem Public Key verschlüsselt wurde, kann **nur** der Private Key entschlüsseln – und umgekehrt.
+> **Merkregel:** Was mit dem Public Key verschlüsselt wurde, kann **nur** der Private Key entschlüsseln. Beim Signieren ist die Rolle umgekehrt: signiert wird mit dem Private Key, geprüft mit dem Public Key (nächster Abschnitt).
 
 ---
 
@@ -51,15 +51,15 @@ flowchart LR
 
 ### Public Key Infrastructure (PKI)
 
-Die **PKI** ist ein System zur Verwaltung von digitalen Zertifikaten und öffentlichen Schlüsseln. Sie löst das zentrale Problem der asymmetrischen Kryptografie: Woher weiß ich, dass ein Public Key wirklich zu der Person/Organisation gehört, für die er ausgegeben wird?
+Die **PKI** ist ein System zur Verwaltung von digitalen Zertifikaten und öffentlichen Schlüsseln. Sie löst das zentrale Problem der asymmetrischen Kryptografie: Woher weiss ich, dass ein Public Key wirklich zu der Person/Organisation gehört, für die er ausgegeben wird?
 
 #### Zertifikatskette (Chain of Trust)
 
 ```mermaid
 flowchart TD
   RC["Root-CA\nz.B. ISRG Root X1\n(im Betriebssystem verankert)"]
-  IC["Intermediate-CA\nz.B. Let's Encrypt R3\n(signiert von Root-CA)"]
-  EC["End-Entity-Zertifikat\nz.B. tbz.ch\n(signiert von Intermediate-CA)"]
+  IC["Intermediate-CA\nz.B. eine Zwischenzertifizierungsstelle\nvon Let's Encrypt\n(signiert von Root-CA)"]
+  EC["End-Entity-Zertifikat\neiner Website\n(signiert von Intermediate-CA)"]
   BR["Browser / Client\nprüft Kette bis zur Root-CA"]
 
   RC -- "signiert" --> IC
@@ -117,27 +117,31 @@ sequenceDiagram
 
 <details>
   <summary>
-	Block: Hybridverschlüsselung im Alltag (~35')
+	Block: Hybridverschlüsselung im Alltag (~25')
   </summary>
 
 ## Hybridverschlüsselung – das Beste aus beiden Welten
 
 > 🤖 **Copilot-Agent:** [M231 T07b Hybrid](https://copilot.cloud.microsoft/chat/?titleId=T_5db67ea1-0f89-9b86-1420-c5b75fc51976&source=embedded-builder) — mit dem TBZ-Konto öffnen und **Start** tippen.
 
-In der Praxis verwendet man **nie** nur symmetrische oder nur asymmetrische Verschlüsselung. Stattdessen kombiniert man beide Verfahren: das nennt man **Hybridverschlüsselung**.
+Bei der Kommunikation über ein Netzwerk kombiniert man in der Praxis beide Verfahren: das nennt man **Hybridverschlüsselung**.
 
 **Warum?**
-- Asymmetrisch: sicherer Schlüsselaustausch, aber sehr langsam (1000× langsamer als AES)
+- Asymmetrisch: sicherer Schlüsselaustausch, aber sehr langsam (Faustregel: rund 1000× langsamer als AES)
 - Symmetrisch: sehr schnell, aber das Schlüsselverteilungsproblem
 - Hybrid: Man nutzt asymmetrische Kryptografie nur für den **Schlüsselaustausch**, danach wird mit dem ausgetauschten symmetrischen Schlüssel die eigentliche Kommunikation verschlüsselt.
 
+**Zwei Varianten des Schlüsselaustauschs:**
+- **Sitzungsschlüssel übertragen (z. B. PGP):** Der Absender erzeugt einen zufälligen Sitzungsschlüssel, verschlüsselt damit die Nachricht symmetrisch und verschlüsselt den Sitzungsschlüssel mit dem Public Key des Empfängers. Der Empfänger entschlüsselt den Sitzungsschlüssel mit seinem Private Key und damit die Nachricht.
+- **Sitzungsschlüssel vereinbaren (HTTPS mit TLS 1.3, Diagramm):** Client und Server schicken sich je einen Key Share und berechnen daraus mit Diffie-Hellman (ECDHE) beide denselben Sitzungsschlüssel – er wird nie übertragen. Der Server beweist seine Identität mit seinem Zertifikat und einer Signatur mit seinem Private Key; der Client prüft das Zertifikat. Dass der Client den Sitzungsschlüssel mit dem Public Key des Servers verschlüsselt, gab es nur bis TLS 1.2.
+
 ```mermaid
 flowchart LR
-  subgraph Phase1["Phase 1: Schlüsselaustausch (asymmetrisch)"]
+  subgraph Phase1["Phase 1: Schlüsselaustausch (asymmetrisch, TLS 1.3)"]
     direction LR
-    C1["Client"] -- "Server-Zertifikat\nprufen" --> S1["Server"]
-    C1 -- "Sitzungsschluessel\n(mit Public Key verschluesselt)" --> S1
-    S1 -- "Sitzungsschluessel\n(mit Private Key entschluesselt)" --> S1
+    C1["Client"] -- "Key Share" --> S1["Server"]
+    S1 -- "Key Share + Zertifikat\n+ Signatur (Private Key)" --> C1
+    K["Beide berechnen denselben\nSitzungsschlüssel (ECDHE),\ner wird nie übertragen"]
   end
   subgraph Phase2["Phase 2: Datentransfer (symmetrisch, AES)"]
     direction LR
@@ -176,7 +180,7 @@ Bei **End-to-End-Verschlüsselung** (wie bei Signal oder WhatsApp) wird die Nach
 
 <details>
   <summary>
-	Block: Dateiablagesysteme & Ordnungsprinzipien (~50')
+	Block: Dateiablagesysteme & Ordnungsprinzipien (~50', inkl. eigenes Ablagesystem)
   </summary>
 
 ## Dateiablagesysteme
@@ -247,21 +251,19 @@ flowchart TD
   AR["Archivierung\nLangzeitarchiv\nzugriffsgeschuetzt,\nnicht aktiv genutzt"]
   L["Loeschung\nSichere, datenschutz-\nkonforme Vernichtung\nUeberschreiben / Degaussing"]
 
-  E -- "nach Abschluss\ndes Vorgangs" --> N
-  N -- "Aufbewahrungsfrist\nbeginnt" --> A
-  A -- "Frist abgelaufen\noder nicht mehr aktuell" --> AR
-  AR -- "Aufbewahrungsfrist\nendgueltig abgelaufen" --> L
+  E --> N
+  N -- "Vorgang abgeschlossen:\nAufbewahrungsfrist\nbeginnt" --> A
+  A -- "nicht mehr\naktiv genutzt" --> AR
+  AR -- "Aufbewahrungsfrist\nabgelaufen" --> L
 ```
 
 **Aufbewahrungsfristen (Schweiz, Auswahl):**
 - Geschäftsbücher / Buchungsbelege: **10 Jahre** (OR Art. 958f)
-- Personalakten: **10 Jahre** nach Austritt
-- E-Mails mit Geschäftswert: **10 Jahre**
-- Patientendossiers: **10–20 Jahre** (je nach Kanton)
+- Patientendossiers: **10–20 Jahre**, je nach Kanton unterschiedlich
 
 **Sichere Datenlöschung:**
 - Einfaches «Löschen» oder «Papierkorb leeren» genügt **nicht** (Daten bleiben auf der Festplatte, nur der Index-Eintrag wird entfernt)
-- Methoden: **Überschreiben** (z. B. NIST 800-88, mind. 1-3 Durchgänge), **physische Zerstörung**, **Degaussing** (Entmagnetisierung bei Magnetfestplatten), **Crypto Erase** (bei SSDs: Schlüssel löschen)
+- Methoden: **Überschreiben** (z. B. nach NIST SP 800-88), **physische Zerstörung**, **Degaussing** (Entmagnetisierung bei Magnetfestplatten), **Crypto Erase** (bei SSDs: Schlüssel löschen)
 
 ---
 
@@ -277,7 +279,7 @@ flowchart TD
 | **Verfügbarkeit** | Abhängig von lokaler Infrastruktur | Abhängig von Internetverbindung |
 | **Compliance** | Einfach kontrollierbar | CH-Daten in US-Cloud? CLOUD Act! |
 
-> **Wichtig für den Datenschutz:** Wenn Personendaten in eine Cloud ausserhalb der Schweiz oder des EWR übertragen werden, braucht es eine gesetzliche Grundlage (z. B. Standardvertragsklauseln). US-Cloud-Dienste unterliegen dem **CLOUD Act**, was bedeutet, dass US-Behörden theoretisch Zugriff auf Daten verlangen können.
+> **Wichtig für den Datenschutz:** Werden Personendaten in eine Cloud in einem Land **ohne angemessenes Datenschutzniveau** übertragen (massgebend ist die Länderliste des Bundesrats, Art. 16 revDSG), braucht es zusätzliche Garantien, z. B. Standardvertragsklauseln. US-Cloud-Dienste unterliegen dem **CLOUD Act**, was bedeutet, dass US-Behörden theoretisch Zugriff auf Daten verlangen können.
 
 ---
 
@@ -298,47 +300,44 @@ flowchart TD
 2. Berücksichtigen Sie die Aufbewahrungsfristen.
 3. Welche Ordner würden Sie in der Cloud ablegen, welche lokal? Begründen Sie.
 
+---
+
+### Auftrag: Eigenes Ablagesystem (LB3-Kriterium Nr. 11)
+
+> Sozialform: Einzelarbeit
+> Dauer: 15min
+> Abgabe: Git-Repository
+
+1. Beschreiben Sie Ihr eigenes Ablage- und Ordnungssystem für Dateien (Ordnerstruktur, Namenskonvention).
+2. Wenden Sie es sichtbar in Ihrem Portfolio-Repository an.
+3. Begründen Sie in 2–3 Sätzen, warum Sie dieses System gewählt haben.
+
 </details>
 
 
 <details>
   <summary>
-	Block: LB3-Checkpoint – Passwortverwaltung & Auskunftsbegehren (~40')
+	Block: LB3 – Checkpoint Passwortverwaltung & Auskunftsbegehren (~20')
   </summary>
 
 ## LB3 – Checkpoint
 
-> Sozialform: Einzelarbeit / individuelle Checkpoint-Gespräche mit Lehrperson
-> Dauer: ~40 Minuten
+### Checkpoint Passwortverwaltung (Kriterium 2 & 3)
 
----
+> Sozialform: Einzelgespräch mit der Lehrperson (3–5 min)
+> Dauer: läuft während der ganzen Lernstrecke – die Lehrperson holt Sie einzeln
 
-### Passwortverwaltung: Kriterien für die Auswahl (Kriterium 2 & 3)
-
-Vergleichen Sie mindestens zwei Passwort-Manager anhand der folgenden Kriterien:
-
-| Kriterium | Beschreibung | Warum wichtig |
-|---|---|---|
-| **Verschlüsselung** | Welcher Algorithmus? Wo werden Daten gespeichert (lokal/Cloud)? | Kernfunktion des Datenschutzes |
-| **Open Source** | Ist der Quellcode einsehbar und geprüft? | Vertrauenswürdigkeit, keine Backdoors |
-| **2FA-Unterstützung** | Kann der Tresor selbst mit 2FA gesichert werden? | Schutz bei Passwort-Leak |
-| **Plattformunterstützung** | Windows, macOS, Linux, iOS, Android, Browser-Plugin? | Alltagstauglichkeit |
-| **Preis / Lizenzmodell** | Kostenlos, Freemium, Abo? | Nachhaltigkeit |
-| **Import/Export** | Können Passwörter exportiert werden? | Datenhaltigkeit, kein Vendor Lock-in |
-| **Passwort-Generator** | Ist ein Generator integriert? | Sicherheit neuer Passwörter |
-| **Sicherheitsaudit** | Wurde der Manager von Dritten geprüft? | Vertrauenswürdigkeit |
-
-**Empfohlene Produkte zum Vergleich:** Bitwarden, KeePassXC, 1Password, Dashlane, NordPass
-
-**Vorgehen für LB3:**
-1. Wählen Sie mind. 2 Produkte.
-2. Füllen Sie die Kriterienliste mit echten Informationen aus (Screenshots als Nachweis).
-3. Schreiben Sie eine begründete Empfehlung (mind. 3 Sätze).
-4. Installieren Sie den gewählten Manager und zeigen Sie der Lehrperson die Installation und grundlegende Nutzung (Checkpoint-Gespräch).
+Zeigen Sie im Gespräch, was Sie an Tag 5 erarbeitet haben:
+- Ihren **Vergleich** von mindestens zwei Passwortmanagern mit **Begründung** Ihrer Entscheidung in mindestens 5 Sätzen ([Tag 5, Aufgabe 3](tag-05.md))
+- den **installierten** Passwortmanager und seine grundlegende Nutzung ([Tag 5, Aufgabe 4](tag-05.md))
 
 ---
 
 ### Auskunftsbegehren schreiben (Kriterium 5)
+
+> Sozialform: Einzelarbeit
+> Dauer: 20min
+> Abgabe: Git-Repository (PDF)
 
 Ein **Auskunftsbegehren** ist Ihr Recht nach Art. 25 revDSG (Schweiz) bzw. Art. 15 DSGVO (EU): Sie können von jedem Unternehmen verlangen zu wissen, welche Daten über Sie gespeichert sind.
 
@@ -371,7 +370,7 @@ Ein **Auskunftsbegehren** ist Ihr Recht nach Art. 25 revDSG (Schweiz) bzw. Art. 
 
 ### Checkpoint-Gespräch mit Lehrperson
 
-Die Lehrperson führt individuelle Kurz-Checkpoints (3–5 Minuten) durch. Bereiten Sie folgende Punkte vor:
+Bereiten Sie für das Gespräch zusätzlich folgende Punkte vor:
 
 | Punkt | Ihre Antwort (vorbereiten) |
 |---|---|
@@ -381,13 +380,16 @@ Die Lehrperson führt individuelle Kurz-Checkpoints (3–5 Minuten) durch. Berei
 | Anzahl Lernjournal-Einträge | |
 | Grösste offene Frage / Problem | |
 
----
+</details>
+
+
+<details>
+  <summary>
+	Block: Lernjournal (~5')
+  </summary>
 
 ### Lernjournal-Eintrag Tag 7
 
-Halten Sie fest:
-- Was war Ihnen bei asymmetrischer Verschlüsselung, PKI und Hybridverschlüsselung neu oder noch unklar?
-- Was haben Sie für LB3 heute erarbeitet (Passwortverwaltung, Auskunftsbegehren)?
-- Was sind Ihre nächsten Schritte bis zum LB3-Abgabetermin (Tag 9)?
+Führen Sie Ihr Lernjournal zu Tag 7 nach.
 
 </details>
